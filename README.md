@@ -8,16 +8,16 @@ I solve problems in **C++**, build interfaces in **React + Tailwind**, and wire 
 
 ## 🚀 What I'm Up To
 
-- 🏆 Building for **SIH 2026** (more on that below)
+- 🏆 Built for **SIH 2026** (more on that below)
 - 🌐 Building my **developer portfolio**: 3D flip-calendar hero, a pull-cord theme switcher, and a physics-y UI that I may have over-engineered on purpose
 - 🧠 Grinding **LeetCode in C++**, focusing on optimal solutions
-- ☁️ Getting better at deployment, CI/CD, and Docker (the hard way, via real 500 errors)
+- ☁️ Getting better at deployment
 
 ---
 
 ## 🛠️ Featured Projects
 
-### 🏥 MediKiosk / AyurKiosk — *SIH26047*
+### 🏥 MediKiosk 
 AI-powered clinical intake platform that guides patients through case-taking and structures the data for doctors.
 `FastAPI` `Vanilla JS` `SQLite` · [Repo](https://github.com/tahseencode/Patient-Case-Taking-Software)
 
